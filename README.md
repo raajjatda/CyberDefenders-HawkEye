@@ -3,8 +3,7 @@
 Q1 : How many packets does the capture have?
 
 
-CyberDefenders
-/README.md
+
 ans : ```4003```
 
 ---
