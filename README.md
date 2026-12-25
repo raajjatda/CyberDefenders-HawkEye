@@ -3,7 +3,7 @@
 Q1 : How many packets does the capture have?
 
 
-![alt text](Image#1.jpeg)
+(Image#1.jpeg)
 
 ans : ```4003```
 
