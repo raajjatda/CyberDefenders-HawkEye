@@ -1,7 +1,9 @@
 # HawkEye Lab
 ---
 Q1 : How many packets does the capture have?
-(Image#2.jpeg)
+
+
+(Image#1.jpeg)
 
 ans : ```4003```
 
