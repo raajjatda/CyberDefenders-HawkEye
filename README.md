@@ -3,8 +3,8 @@
 Q1 : How many packets does the capture have?
 
 
-Image#1.jpeg
-
+CyberDefenders
+/README.md
 ans : ```4003```
 
 ---
